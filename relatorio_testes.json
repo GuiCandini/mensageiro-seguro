@@ -1,0 +1,259 @@
+{
+  "executado_em": "2026-12-04T19:14:41.633876+00:00",
+  "projeto_temporario": "mensageirotestec4d59a3b8d",
+  "concluido": true,
+  "aprovados": 50,
+  "executados": 50,
+  "resultados": [
+    {
+      "teste": "Configuracao isolada do ambiente",
+      "resultado": "OK",
+      "segundos": 0.32
+    },
+    {
+      "teste": "Construir e iniciar AC, cliente e servidor",
+      "resultado": "OK",
+      "segundos": 9.34
+    },
+    {
+      "teste": "Criar AC raiz e intermediaria",
+      "resultado": "OK",
+      "segundos": 0.42
+    },
+    {
+      "teste": "Emitir certificado do servidor",
+      "resultado": "OK",
+      "segundos": 0.28
+    },
+    {
+      "teste": "Registrar alice com cofre cifrado",
+      "resultado": "OK",
+      "segundos": 0.51
+    },
+    {
+      "teste": "Registrar bruno com cofre cifrado",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Registrar eva com cofre cifrado",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Preparar CSRs invalidos",
+      "resultado": "OK",
+      "segundos": 1.31
+    },
+    {
+      "teste": "Recusar CSR com assinatura adulterada",
+      "resultado": "OK",
+      "segundos": 0.46
+    },
+    {
+      "teste": "Recusar CSR solicitando CA:TRUE",
+      "resultado": "OK",
+      "segundos": 0.38
+    },
+    {
+      "teste": "Emitir certificado de alice",
+      "resultado": "OK",
+      "segundos": 0.87
+    },
+    {
+      "teste": "Emitir certificado de bruno",
+      "resultado": "OK",
+      "segundos": 1.05
+    },
+    {
+      "teste": "Emitir certificado de eva",
+      "resultado": "OK",
+      "segundos": 0.83
+    },
+    {
+      "teste": "Iniciar proxy com mTLS",
+      "resultado": "OK",
+      "segundos": 1.89
+    },
+    {
+      "teste": "TLS 1.3 e recusa de TLS 1.2",
+      "resultado": "OK",
+      "segundos": 0.25
+    },
+    {
+      "teste": "Isolamento da API",
+      "resultado": "OK",
+      "segundos": 4.49
+    },
+    {
+      "teste": "Acesso mTLS de alice",
+      "resultado": "OK",
+      "segundos": 0.52
+    },
+    {
+      "teste": "Acesso mTLS de bruno",
+      "resultado": "OK",
+      "segundos": 0.5
+    },
+    {
+      "teste": "Acesso mTLS de eva",
+      "resultado": "OK",
+      "segundos": 0.56
+    },
+    {
+      "teste": "Recusar senha incorreta do cofre",
+      "resultado": "OK",
+      "segundos": 0.49
+    },
+    {
+      "teste": "Publicar pacote de alice",
+      "resultado": "OK",
+      "segundos": 0.46
+    },
+    {
+      "teste": "Publicar pacote de bruno",
+      "resultado": "OK",
+      "segundos": 0.56
+    },
+    {
+      "teste": "Publicar pacote de eva",
+      "resultado": "OK",
+      "segundos": 0.67
+    },
+    {
+      "teste": "Alice envia mensagem cifrada para Bruno",
+      "resultado": "OK",
+      "segundos": 0.53
+    },
+    {
+      "teste": "Servidor armazena envelope sem o texto em claro",
+      "resultado": "OK",
+      "segundos": 0.25
+    },
+    {
+      "teste": "Bruno verifica e decifra a mensagem",
+      "resultado": "OK",
+      "segundos": 0.59
+    },
+    {
+      "teste": "Bruno responde para Alice",
+      "resultado": "OK",
+      "segundos": 0.49
+    },
+    {
+      "teste": "Alice verifica e decifra a resposta",
+      "resultado": "OK",
+      "segundos": 0.54
+    },
+    {
+      "teste": "Enviar texto identico: envio 1",
+      "resultado": "OK",
+      "segundos": 0.44
+    },
+    {
+      "teste": "Enviar texto identico: envio 2",
+      "resultado": "OK",
+      "segundos": 0.42
+    },
+    {
+      "teste": "Mesmo texto produz envelopes diferentes",
+      "resultado": "OK",
+      "segundos": 0.21
+    },
+    {
+      "teste": "Bruno recebe as duas mensagens novas",
+      "resultado": "OK",
+      "segundos": 0.51
+    },
+    {
+      "teste": "Reiniciar cliente mantendo seus volumes",
+      "resultado": "OK",
+      "segundos": 3.57
+    },
+    {
+      "teste": "Protecao contra replay persiste apos reiniciar",
+      "resultado": "OK",
+      "segundos": 0.83
+    },
+    {
+      "teste": "Eva nao recebe mensagens de Bruno",
+      "resultado": "OK",
+      "segundos": 0.43
+    },
+    {
+      "teste": "Preparar amostra real para os ataques",
+      "resultado": "OK",
+      "segundos": 0.61
+    },
+    {
+      "teste": "Ataque: sem-certificado",
+      "resultado": "OK",
+      "segundos": 0.44
+    },
+    {
+      "teste": "Ataque: ac-falsa",
+      "resultado": "OK",
+      "segundos": 0.33
+    },
+    {
+      "teste": "Ataque: publicar-como-bruno",
+      "resultado": "OK",
+      "segundos": 0.42
+    },
+    {
+      "teste": "Ataque: ler-servidor",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Ataque: adulterar",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Ataque: redirecionar",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Ataque: repetir",
+      "resultado": "OK",
+      "segundos": 0.4
+    },
+    {
+      "teste": "Ataque: falsificar",
+      "resultado": "OK",
+      "segundos": 0.5
+    },
+    {
+      "teste": "Ataque: trocar-chave",
+      "resultado": "OK",
+      "segundos": 0.36
+    },
+    {
+      "teste": "Eva acessa antes da revogacao",
+      "resultado": "OK",
+      "segundos": 0.39
+    },
+    {
+      "teste": "Revogar Eva e aplicar a nova LCR",
+      "resultado": "OK",
+      "segundos": 2.66
+    },
+    {
+      "teste": "Ataque: revogado",
+      "resultado": "OK",
+      "segundos": 0.46
+    },
+    {
+      "teste": "Cliente tambem recusa localmente Eva revogada",
+      "resultado": "OK",
+      "segundos": 0.38
+    },
+    {
+      "teste": "Alice continua acessando apos revogar Eva",
+      "resultado": "OK",
+      "segundos": 0.43
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+# Senhas e segredos
+.env
+secrets/
+
+# Dados gerados durante a execução
+dados/
+
+# Chaves privadas e arquivos de identidade
+*.key
+*.p12
+*.pfx
+
+# Arquivos temporários do Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
